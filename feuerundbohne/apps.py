@@ -8,7 +8,7 @@ class MyConfig(AppConfig):
     def ready(self):
         from django.forms import BooleanField
         from juntagrico.forms import RegisterMemberForm
-        accept_fotos = (' Ich bin damit einverstanden, dass Fotos von mir auf der Internetseite der '
+        accept_fotos = ('Ich bin damit einverstanden, dass Fotos von mir auf der Internetseite der '
                         'Genossenschaft veröffentlicht werden. Wenn ich das nicht möchte, kontaktiere '
                         'ich Feuer&Bohne per Mail (info@feuerundbohne.ch).')
         original_init = RegisterMemberForm.__init__
