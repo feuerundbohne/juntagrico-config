@@ -1,0 +1,23 @@
+{% extends "juntagrico/mails/member/base.txt" %}
+{% load i18n %}
+{% load juntagrico.config %}
+
+{% block message %}
+{% contacts "for_members" as contact_email %}
+{% config "faq_doc" as c_faq_doc %}
+{% enriched_organisation "D" as v_d_enriched_organisation %}
+{% blocktrans %}Wir freuen uns, dich bei {{ v_d_enriched_organisation }} zu begrüssen.{% endblocktrans %}
+
+{% blocktrans %}Nutze diesen Bestätigungslink um deine E-Mail-Adresse zu bestätigen:{% endblocktrans %}
+{{ server_url }}{% url 'confirm' recipient.get_hash %}
+
+{% blocktrans %}Um dich auf {{server_url}} einloggen zu können benutze folgende Daten{% endblocktrans %}:
+{% trans "Email:" %} {{ recipient.email }}
+{% trans "Passwort:" %} {{ password }}
+
+{% if c_faq_doc.strip %}
+{% blocktrans with fd=c_faq_doc|safe %}Für weitere Fragen schaust du in den FAQ ({{ fd }}) nach oder schreibst eine Mail an {{ contact_email }}.{% endblocktrans %}
+{% else %}
+{% blocktrans %}Für weitere Fragen schreibe eine Mail an {{ contact_email }}.{% endblocktrans %}
+{% endif %}
+{% endblock %}
