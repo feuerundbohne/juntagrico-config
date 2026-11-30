@@ -7,7 +7,7 @@
     {% blocktrans with v_subscription=vocabulary.subscription %}{{ v_subscription }} zusammenstellen{% endblocktrans %}
 {% endblock %}
 
-<p>
+{% block content %}
     {% blocktrans with v_subscription=vocabulary.subscription v_subscription_pl=vocabulary.subscription_pl %}
         Hier kannst du dein {{ v_subscription }} wählen.<br><br>
         Die {{ v_subscription_pl }} sind nach Grosse sortiert. Wir bieten 3 verschiedene Grosse an.<br>
@@ -20,9 +20,6 @@
         Falls du nur für eine Mitgliedschaft interessiert bist, kannst du auch weiter ohne {{ v_subscription_pl }} gehen. 
         Es wird jeder Zeit möglich sein ein {{ v_subscription_pl }} von deinem Konto zu bestellen.
     {% endblocktrans %}
-</p>
-
-{% block content %}
     {% crispy form %}
 {% endblock %}
 
