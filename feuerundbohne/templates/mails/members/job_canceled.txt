@@ -15,7 +15,7 @@ Dein Arbeitseinsatz "{{ jtg }}" um {{ jt }}-{{ jet }} wurde leider Abgesagt.
 {% trans "Ort" %}:             {{ job.type.location }}
 {% trans "Einsatz ansehen" %}: {{ serverurl }}{% url 'job' job.id %}
 {% blocktrans trimmed%}
-Wir hoffen, dich bei einem anderen Einsatz wieder zu sehen!
+Es tut uns leid und hoffen dich bei einem anderen Einsatz wieder zu sehen!
 {% endblocktrans %}
 
 {% blocktrans trimmed %}
