@@ -181,7 +181,7 @@ ORGANISATION_BANK_CONNECTION = {"PC" : "46-110-7",
             "BIC" : "ABSOCH22XXX",
             "NAME" : "Alternative Bank Schweiz",
             "ESR" : ""}
-ENFORCE_MAIL_CONFIRMATION = False
+ENFORCE_MAIL_CONFIRMATION = True
 MEMBERSHIP = {
     'enable': True,
     'required_shares': 1,
