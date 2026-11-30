@@ -77,7 +77,7 @@ TEMPLATES = [
         },
     },
 ]
-UNLOCK_MAILTEMPLATES = True
+UNLOCK_MAILTEMPLATES = False
 
 WSGI_APPLICATION = 'feuerundbohne.wsgi.application'
 
