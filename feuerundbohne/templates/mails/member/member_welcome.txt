@@ -15,7 +15,8 @@
 {% trans "Email:" %} {{ recipient.email }}
 {% trans "Passwort:" %} {{ password }}
 
-{% blocktrans %}Bitte wechselst dein Passwort: {{server_url}}{% url 'password' %} {% endblocktrans %}:
+{% blocktrans %}Bitte wechselst dein Passwort:{% endblocktrans %}
+{{server_url}}{% url 'password' %}
 
 {% if c_faq_doc.strip %}
 {% blocktrans with fd=c_faq_doc|safe %}Für weitere Fragen schaust du in den FAQ ({{ fd }}) nach oder schreibst eine Mail an {{ contact_email }}.{% endblocktrans %}
