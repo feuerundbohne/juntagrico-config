@@ -77,7 +77,7 @@ TEMPLATES = [
         },
     },
 ]
-UNLOCK_MAILTEMPLATES = False
+UNLOCK_MAILTEMPLATES = False  # To be able to modify the mail template for our own communication from the Admin side, by default set to False
 
 WSGI_APPLICATION = 'feuerundbohne.wsgi.application'
 
