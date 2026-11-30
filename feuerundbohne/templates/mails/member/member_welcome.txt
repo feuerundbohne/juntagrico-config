@@ -18,11 +18,10 @@
 {% blocktrans %}Bitte wechselst dein Passwort:{% endblocktrans %}
 {{server_url}}{% url 'password' %}
 
-{% blocktrans %}Falls du ein Abo bestellst hast, werden wir uns bald melden, um Startdatum zu bestetigen 
-sowie weitere Informationen zu teilen.{% endblocktrans %}
+{% blocktrans %}Falls du ein Abo bestellst hast, werden wir uns bald melden, um Startdatum zu bestetigen sowie weitere Informationen zu teilen.{% endblocktrans %}
 
-{% blocktrans %}Für Kommunikationen zwischen Mitglieder, wir benutzen Slack. Hier ist 
-<a href="https://join.slack.com/t/feuerbohne/shared_invite/zt-4ipyqn8ys-uYgTqW20T~~Adnh0e~lPFQ">das Link zu unserer Gruppe</a>
+{% blocktrans %}Für Kommunikationen zwischen Mitglieder, wir benutzen Slack. Hier ist das Link zu unserer Gruppe:
+https://join.slack.com/t/feuerbohne/shared_invite/zt-4ipyqn8ys-uYgTqW20T~~Adnh0e~lPFQ
 {% endblocktrans %}
 
 {% if c_faq_doc.strip %}
