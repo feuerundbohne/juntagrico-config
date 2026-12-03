@@ -203,7 +203,6 @@ ORGANISATION_WEBSITE = {
     'name': "www.feuerundbohne.ch",
     'url': "https://www.feuerundbohne.ch"
 }
-URL_PROTOCOL = "https://www."  # since Juntagrico changed server, we use www.fubatja.ch and the fubatja.ch is redirected to www.fubatja.ch; we need to change here otherwise all the links send in email are not working
 
 LINK_BUSINESS_REGULATIONS = "https://www.feuerundbohne.ch/app/download/12971934726/Betriebsreglement_ab+GV+2024.pdf?t=1755644483"
 LINK_BYLAWS = "https://www.feuerundbohne.ch/app/download/12959423926/Statuten.pdf?t=1755644483"
